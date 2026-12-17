@@ -28,20 +28,6 @@ and accounting foundations for individuals and small businesses.
 - **Maintainable foundations:** well-defined domain boundaries, testable
   services and documented interfaces.
 
-## Projects
-
-| Repository | Focus |
-|---|---|
-| [finsentry-app](https://github.com/finsentry-app/finsentry-app) | Main product application |
-| [finsentry-ui](https://github.com/finsentry-app/finsentry-ui) | Shared UI and design system |
-| [cash-rs](https://github.com/finsentry-app/cash-rs) | Rust accounting engine |
-| [cash-server](https://github.com/finsentry-app/cash-server) | HTTP API for the accounting engine |
-| [finsentry-integrations](https://github.com/finsentry-app/finsentry-integrations) | External provider integrations |
-| [finsentry-infrastructure](https://github.com/finsentry-app/finsentry-infrastructure) | Deployment and platform operations |
-| [finsentry-docs](https://github.com/finsentry-app/finsentry-docs) | Product and developer documentation |
-
-Some repositories may be private or unavailable to the public.
-
 ## Contributing
 
 Please read the organization-level [contribution guidelines](https://github.com/finsentry-app/.github/blob/HEAD/CONTRIBUTING.md)
