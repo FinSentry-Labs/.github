@@ -1,0 +1,39 @@
+name: Bug report
+description: Report a reproducible problem in FinSentry.
+title: "[Bug]: "
+labels: ["type:bug"]
+body:
+  - type: markdown
+    attributes:
+      value: "Do not include real account numbers, bank statements, credentials or other personal financial data."
+  - type: input
+    id: component
+    attributes:
+      label: Component
+      description: Which application, service or module is affected?
+      placeholder: cash-server / finsentry-app / cash-rs
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behavior
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual behavior
+    validations:
+      required: true
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: Steps to reproduce
+      description: Use synthetic data only.
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Version / commit
