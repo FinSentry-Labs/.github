@@ -1,2 +1,2 @@
 # .github
-Public organization profile for finsentry-app
+Public organization profile for finsentry.app
