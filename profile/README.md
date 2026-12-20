@@ -43,4 +43,4 @@ financial data in public issues.
 
 ---
 
-[Website](https://finsentry.app) · [GitHub](https://github.com/finsentry-app)
+[Website](https://finsentry.app) · [GitHub](https://github.com/FinSentry-Labs)
